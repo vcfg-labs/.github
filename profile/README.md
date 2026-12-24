@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/vcfg-labs/vcfg/main/docs/logo/vcfg_logo_256.png" alt="VCFG logo" width="128"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/vcfg-labs/.github/main/logo/vcfg-labs.svg" alt="VCFG Labs logo" width="128"></p>
 
 <h1 align="center">VCFG Labs</h1>
 
