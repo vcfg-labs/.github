@@ -18,7 +18,7 @@ We plan to publish our other frame generation projects here too.
 
 ### Get help or take part
 
-- Questions, test results and beta builds: [Discord](https://discord.gg/ARjeXpZAk)
+- Questions, test results and beta builds: [Discord](https://discord.gg/bVuF8YxXMT)
 - Bugs and game reports: [VCFG issue forms](https://github.com/vcfg-labs/vcfg/issues/new/choose)
 - Code changes: [contributing guide](https://github.com/vcfg-labs/vcfg/blob/main/docs/CONTRIBUTING.md)
 
@@ -36,7 +36,7 @@ VCFG is free and experimental. There is no paid version, so do not pay anyone fo
 
 ### Помощь и участие
 
-- Вопросы, результаты тестов и бета-сборки: [Discord](https://discord.gg/ARjeXpZAk)
+- Вопросы, результаты тестов и бета-сборки: [Discord](https://discord.gg/bVuF8YxXMT)
 - Ошибки и отчёты об играх: [формы в репозитории VCFG](https://github.com/vcfg-labs/vcfg/issues/new/choose)
 - Правки в код: [руководство для участников](https://github.com/vcfg-labs/vcfg/blob/main/docs/CONTRIBUTING.md) (на английском)
 
