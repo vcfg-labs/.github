@@ -4,6 +4,8 @@
 
 <p align="center"><b>Open-source frame generation for games, and tools for plugin developers.</b></p>
 
+<p align="center"><a href="https://boosty.to/melnikow/donate"><img src="https://raw.githubusercontent.com/vcfg-labs/.github/main/logo/support-vcfg.svg" alt="Support VCFG" width="300"></a></p>
+
 ## Projects
 
 | Project | What it does | Links |
@@ -19,5 +21,9 @@ We plan to publish our other frame generation projects here too.
 - Bugs and game reports: [VCFG issue forms](https://github.com/vcfg-labs/vcfg/issues/new/choose)
 - Emulator problems: [shadps4-vcfg issues](https://github.com/vcfg-labs/shadps4-vcfg/issues)
 - Code changes: contributing guides for [VCFG](https://github.com/vcfg-labs/vcfg/blob/main/docs/CONTRIBUTING.md) and the [emulator](https://github.com/vcfg-labs/shadps4-vcfg/blob/main/CONTRIBUTING.md)
+
+## Support VCFG
+
+We pay for the servers and tools behind VCFG ourselves. If you want to help, you can [donate on Boosty](https://boosty.to/melnikow/donate). Donations are voluntary, and this is the only official link.
 
 VCFG is free and experimental. There is no paid version, so do not pay anyone for it.
